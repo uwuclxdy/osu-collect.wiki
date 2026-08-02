@@ -1,6 +1,6 @@
 # Keybindings
 
-Press <kbd>?</kbd> anywhere in the app for this list as an overlay.
+Press <kbd>?</kbd> anywhere in the app for the in-app overlay. It carries the keys for the current tab; this page is the full list.
 
 ## Global
 
@@ -27,10 +27,12 @@ Press <kbd>?</kbd> anywhere in the app for this list as an overlay.
 | <kbd>1</kbd>-<kbd>3</kbd> | Jump straight to a source (find / collection / update) |
 | <kbd>←</kbd> <kbd>→</kbd> | Focus the list / preview pane inside a browse |
 | <kbd>↑</kbd> <kbd>↓</kbd> | Step through the difficulty list in a focused preview |
+| <kbd>↵</kbd> <kbd>space</kbd> | Open a multi-pick find row (`extra` / `rank`) for editing; inside it <kbd>←</kbd> <kbd>→</kbd> move between chips and <kbd>space</kbd> toggles the one you are on. <kbd>↵</kbd> / <kbd>esc</kbd> / <kbd>q</kbd> leave |
 | <kbd>s</kbd> | Jump to the last enabled action button (find / scan / view maps / download); cycle the sort in the update browse |
 | <kbd>a</kbd> / <kbd>A</kbd> | Select all / none (update browse) |
 | <kbd>i</kbd> / <kbd>I</kbd> | Mark a set / whole collection as installed (update preview) |
 | <kbd>u</kbd> / <kbd>U</kbd> | Restore a marked-installed set / whole collection (update preview) |
+| <kbd>↵</kbd> <kbd>space</kbd> | Toggle a previously-deleted set between held back and re-included (update preview) |
 | <kbd>r</kbd> | Recheck failed collections (update source) |
 | <kbd>m</kbd> | Load more results / more titles in a browse |
 | <kbd>+</kbd> <kbd>-</kbd> | Adjust the thread count |
@@ -64,7 +66,7 @@ Off by default; toggle on the config tab or set `display.vim_keys = true`. A <kb
 
 | Keys | Action |
 |---|---|
-| <kbd>h</kbd> <kbd>j</kbd> <kbd>k</kbd> <kbd>l</kbd> | Move (tabs / rows) |
+| <kbd>h</kbd> <kbd>j</kbd> <kbd>k</kbd> <kbd>l</kbd> | Move (tabs / rows / chips) |
 | <kbd>g</kbd><kbd>g</kbd> / <kbd>G</kbd> | Jump to top / bottom |
 | <kbd>ctrl</kbd>+<kbd>u</kbd> / <kbd>ctrl</kbd>+<kbd>d</kbd> | Page up / down |
 | <kbd>i</kbd> / <kbd>a</kbd> | Start editing the focused field |
